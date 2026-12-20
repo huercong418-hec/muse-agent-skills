@@ -168,19 +168,19 @@ author: huercong418-hec
 
 ## Available connectors
 
-- Use `muse.connector_search` to find other connectors and `muse.skill_search` to find related skills.
+- Use connector search to find other connectors and skill search to find related skills.
 
-- If nothing here fits, look on the web for a maintained API or MCP server and set it up with [Custom Connectors and MCPs](/opt/muse/skills/custom-connector-setup/SKILL.md), or build a custom connector.
+- If nothing here fits, look on the web for a maintained API or MCP server and set it up with a custom-connector setup guide, or build a custom connector.
 
 ## Alternatives for better results
 
-- Pair this discipline with the A-share data skills found through `muse.skill_search` for quotes, fund flow, limit-up pools and technical levels. Those supply the numbers, and this skill governs how they are checked and reported.
+- Pair this discipline with the A-share data skills found through skill search for quotes, fund flow, limit-up pools and technical levels. Those supply the numbers, and this skill governs how they are checked and reported.
 
 - Keep a dated scan log with coverage counts and flagged names, so scan coverage and alert delay can be proved from the log rather than memory.
 
 ## Reference
 
-- `evaluation-parameters.md` holds the scoring, hard-filter, buffer, R1, sentiment-channel, first-board and delivery parameters adopted on 2026-12-17. Open it with `muse.read` when a screen, score or workbook update needs those values, after checking standing rules and memory for anything newer.
+- `evaluation-parameters.md` holds the scoring, hard-filter, buffer, R1, sentiment-channel, first-board and delivery parameters adopted on 2026-12-17. Open it with your file-reading tool when a screen, score or workbook update needs those values, after checking standing rules and memory for anything newer.
 
 ---
 Created and maintained by [huercong418-hec](https://github.com/huercong418-hec).
