@@ -42,9 +42,9 @@ author: huercong418-hec
 
 ## Available connectors
 
-- Use `muse.connector_search` to find other connectors and `muse.skill_search` to find related skills.
+- Use connector search to find other connectors and skill search to find related skills.
 
-- If nothing here fits, look on the web for a maintained API or MCP server and set it up with [Custom Connectors and MCPs](/opt/muse/skills/custom-connector-setup/SKILL.md), or build a custom connector.
+- If nothing here fits, look on the web for a maintained API or MCP server and set it up with a custom-connector setup guide, or build a custom connector.
 
 ## Alternatives for better results
 
